@@ -1,0 +1,12 @@
+{
+  "appId": "com.yourname.everydayai",
+  "appName": "EverydayAI",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#0f0f1a"
+    }
+  }
+}
